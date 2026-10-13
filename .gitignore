@@ -1,1 +1,5 @@
-/mini-shell
+/src/mini-shell
+*.o
+util/parser/UseParser
+util/parser/CUseParser
+util/parser/DisplayStructure
